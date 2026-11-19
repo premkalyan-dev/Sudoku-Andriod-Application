@@ -706,26 +706,6 @@ fun SudokuHomeScreen(
             }
         }
 
-        // Action Section (Continue Playing)
-        if (uiState.hasSavedGame && uiState.latestSavedGame != null) {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                Text(
-                    "CONTINUE PLAYING",
-                    color = TextMuted,
-                    style = MaterialTheme.typography.labelLarge,
-                    textAlign = TextAlign.Start
-                )
-                ResumeGameCard(
-                    savedGame = uiState.latestSavedGame!!,
-                    onContinue = {
-                        val saved = uiState.latestSavedGame!!
-                        val difficulty = if (saved.isDailyChallenge) Difficulty.EXPERT else Difficulty.valueOf(saved.difficulty)
-                        onContinueGame(difficulty, saved.isDailyChallenge)
-                    }
-                )
-            }
-        }
-
         // Logo & Title Section
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -758,6 +738,26 @@ fun SudokuHomeScreen(
             )
             DifficultyGrid { difficulty ->
                 onStartGame(difficulty, false)
+            }
+        }
+
+        // Action Section (Continue Playing)
+        if (uiState.hasSavedGame && uiState.latestSavedGame != null) {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    "CONTINUE PLAYING",
+                    color = TextMuted,
+                    style = MaterialTheme.typography.labelLarge,
+                    textAlign = TextAlign.Start
+                )
+                ResumeGameCard(
+                    savedGame = uiState.latestSavedGame!!,
+                    onContinue = {
+                        val saved = uiState.latestSavedGame!!
+                        val difficulty = if (saved.isDailyChallenge) Difficulty.EXPERT else Difficulty.valueOf(saved.difficulty)
+                        onContinueGame(difficulty, saved.isDailyChallenge)
+                    }
+                )
             }
         }
 
