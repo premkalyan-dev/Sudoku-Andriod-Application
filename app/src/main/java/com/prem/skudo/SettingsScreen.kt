@@ -1,7 +1,5 @@
 package com.prem.skudo
 
-import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -19,7 +17,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -33,6 +30,7 @@ import com.prem.skudo.viewmodel.SettingsViewModel
 fun SettingsScreen(
     onBack: () -> Unit,
     onViewProfile: () -> Unit,
+    onPrivacyPolicy: () -> Unit = {},
     homeViewModel: HomeViewModel = viewModel(),
     settingsViewModel: SettingsViewModel = viewModel()
 ) {
@@ -120,11 +118,9 @@ fun SettingsScreen(
             }
 
             // About Section
-            val context = LocalContext.current
             SettingsSection("About") {
                 SettingsClickable("Privacy Policy", null, Icons.Default.PrivacyTip) {
-                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://fabulous-crostata-6b5805.netlify.app/"))
-                    context.startActivity(intent)
+                    onPrivacyPolicy()
                 }
                 
                 Row(

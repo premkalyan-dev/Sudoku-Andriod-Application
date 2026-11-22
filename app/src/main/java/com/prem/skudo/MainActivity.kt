@@ -173,7 +173,13 @@ class MainActivity : ComponentActivity() {
                         composable("settings") {
                             SettingsScreen(
                                 onBack = { navController.popBackStack() },
-                                onViewProfile = { navController.navigate("profile") }
+                                onViewProfile = { navController.navigate("profile") },
+                                onPrivacyPolicy = { navController.navigate("privacy_policy") }
+                            )
+                        }
+                        composable("privacy_policy") {
+                            PrivacyPolicyScreen(
+                                onBack = { navController.popBackStack() }
                             )
                         }
                         composable(

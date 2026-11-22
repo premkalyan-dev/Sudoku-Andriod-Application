@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Skudo</title>
+  <meta name="description" content="Official Privacy Policy for Skudo (com.prem.skudo) - Transparent data safety, user privacy practices, and account deletion guidelines in full compliance with Google Play Developer Policies.">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #111827;
+      --bg-card: rgba(17, 24, 39, 0.75);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-highlight: rgba(99, 102, 241, 0.3);
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent-primary: #6366f1;
+      --accent-secondary: #8b5cf6;
+      --accent-glow: rgba(99, 102, 241, 0.2);
+      --accent-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+      --success: #10b981;
+      --success-bg: rgba(16, 185, 129, 0.1);
+      --warning: #f59e0b;
+      --warning-bg: rgba(245, 158, 11, 0.1);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+      --shadow-glow: 0 0 30px rgba(99, 102, 241, 0.25);
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: #ffffff;
+      --bg-card: rgba(255, 255, 255, 0.85);
+      --border-color: rgba(0, 0, 0, 0.08);
+      --border-highlight: rgba(99, 102, 241, 0.4);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent-primary: #4f46e5;
+      --accent-secondary: #7c3aed;
+      --accent-glow: rgba(79, 70, 229, 0.15);
+      --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+      --shadow-glow: 0 0 30px rgba(79, 70, 229, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.68;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient background blur effects */
+    .ambient-glow {
+      position: fixed;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 900px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(139, 92, 246, 0.08) 40%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Header & Navigation */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background-color: rgba(11, 15, 25, 0.82);
+      border-bottom: 1px solid var(--border-color);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    [data-theme="light"] header.site-header {
+      background-color: rgba(248, 250, 252, 0.85);
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .app-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent-gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 1.25rem;
+      box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 16px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-secondary);
+      border-color: var(--border-color);
+      color: var(--text-primary);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(99, 102, 241, 0.45);
+    }
+
+    .theme-toggle {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--accent-primary);
+    }
+
+    /* Hero Banner */
+    .hero-section {
+      position: relative;
+      padding: 60px 24px 40px;
+      text-align: center;
+      z-index: 1;
+    }
+
+    .hero-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid var(--border-highlight);
+      color: var(--accent-primary);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .status-badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--success);
+      box-shadow: 0 0 8px var(--success);
+    }
+
+    h1.page-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      background: linear-gradient(180deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-description {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin: 0 auto 24px;
+    }
+
+    .meta-cards {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .meta-chip strong {
+      color: var(--text-primary);
+    }
+
+    /* Main Content Layout */
+    .main-layout {
+      position: relative;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 24px 80px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+      z-index: 1;
+    }
+
+    @media (max-width: 900px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+      .toc-sidebar {
+        display: none;
+      }
+    }
+
+    /* Table of Contents Sidebar */
+    .toc-sidebar {
+      position: sticky;
+      top: 90px;
+      height: fit-content;
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+      padding-right: 12px;
+    }
+
+    .toc-box {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .toc-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .toc-link:hover, .toc-link.active {
+      color: var(--accent-primary);
+      background-color: var(--accent-glow);
+    }
+
+    /* Content Area */
+    .content-area {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .policy-card:hover {
+      border-color: var(--border-highlight);
+    }
+
+    .policy-card h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--accent-glow);
+      color: var(--accent-primary);
+      font-size: 0.9rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .policy-card h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 22px 0 10px;
+      color: var(--text-primary);
+    }
+
+    .policy-card p {
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+
+    .policy-card ul, .policy-card ol {
+      margin: 12px 0 18px 24px;
+      color: var(--text-secondary);
+    }
+
+    .policy-card li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .policy-card strong {
+      color: var(--text-primary);
+    }
+
+    /* Highlight Banner / Notice */
+    .notice-box {
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin: 18px 0;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 0.92rem;
+    }
+
+    .notice-info {
+      background: rgba(99, 102, 241, 0.08);
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      color: var(--text-secondary);
+    }
+
+    .notice-success {
+      background: var(--success-bg);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--text-secondary);
+    }
+
+    .notice-warning {
+      background: var(--warning-bg);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--text-secondary);
+    }
+
+    .notice-danger {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: var(--text-secondary);
+    }
+
+    .notice-icon {
+      font-size: 1.25rem;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Data Safety Table */
+    .table-container {
+      width: 100%;
+      overflow-x: auto;
+      margin: 20px 0;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    table.data-table th {
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    table.data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      vertical-align: top;
+    }
+
+    table.data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tr:hover td {
+      background-color: rgba(255, 255, 255, 0.02);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .badge-collected {
+      background-color: rgba(99, 102, 241, 0.15);
+      color: var(--accent-primary);
+    }
+
+    .badge-optional {
+      background-color: rgba(245, 158, 11, 0.15);
+      color: var(--warning);
+    }
+
+    .badge-encrypted {
+      background-color: var(--success-bg);
+      color: var(--success);
+    }
+
+    /* Third-party SDK Cards */
+    .sdk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 18px 0;
+    }
+
+    .sdk-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sdk-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .sdk-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+    }
+
+    .sdk-purpose {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .sdk-link {
+      font-size: 0.8rem;
+      color: var(--accent-primary);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 600;
+    }
+
+    .sdk-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Account & Data Deletion interactive form */
+    .deletion-box {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(139, 92, 246, 0.05) 100%);
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin: 20px 0;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus {
+      border-color: var(--accent-primary);
+    }
+
+    /* Footer */
+    footer.site-footer {
+      border-top: 1px solid var(--border-color);
+      background-color: var(--bg-secondary);
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .footer-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-primary);
+    }
+
+    /* Print styling */
+    @media print {
+      body {
+        background: white !important;
+        color: black !important;
+      }
+      header.site-header, .toc-sidebar, .theme-toggle, .btn, .ambient-glow {
+        display: none !important;
+      }
+      .main-layout {
+        grid-template-columns: 1fr !important;
+        padding: 0 !important;
+      }
+      .policy-card {
+        border: 1px solid #ccc !important;
+        box-shadow: none !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand" aria-label="Skudo Home">
+        <div class="app-icon">S</div>
+        <div class="brand-text">
+          <span class="brand-title">Skudo</span>
+          <span class="brand-sub">com.prem.skudo</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" title="Toggle Theme" aria-label="Toggle dark/light theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <a href="#data-deletion" class="btn btn-secondary" id="quickDeleteBtn">Data Deletion</a>
+        <button onclick="window.print()" class="btn btn-primary" id="printBtn">Print Policy</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Header -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="status-badge">
+        <span class="dot"></span>
+        <span>Google Play Policy &amp; Data Safety Compliant</span>
+      </div>
+      <h1 class="page-title">Privacy Policy for Skudo</h1>
+      <p class="hero-description">
+        We value your privacy. This comprehensive privacy policy explains what information we collect, how it is used and secured, and how you can exercise complete control over your personal data.
+      </p>
+
+      <div class="meta-cards">
+        <div class="meta-chip">
+          <span>Application:</span>
+          <strong>Skudo (Sudoku)</strong>
+        </div>
+        <div class="meta-chip">
+          <span>Package Name:</span>
+          <strong>com.prem.skudo</strong>
+        </div>
+        <div class="meta-chip">
+          <span>Target Platform:</span>
+          <strong>Android (Google Play)</strong>
+        </div>
+        <div class="meta-chip">
+          <span>Effective Date:</span>
+          <strong>September 4, 2026</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Layout -->
+  <main class="main-layout">
+
+    <!-- Table of Contents -->
+    <aside class="toc-sidebar" aria-label="Table of contents">
+      <div class="toc-box">
+        <div class="toc-title">Policy Navigation</div>
+        <ul class="toc-list" id="tocList">
+          <li><a href="#overview" class="toc-link">1. Overview &amp; Identity</a></li>
+          <li><a href="#summary" class="toc-link">2. Quick Summary (TL;DR)</a></li>
+          <li><a href="#data-collected" class="toc-link">3. Information We Collect</a></li>
+          <li><a href="#data-usage" class="toc-link">4. How We Use Data</a></li>
+          <li><a href="#data-safety" class="toc-link">5. Play Console Data Safety</a></li>
+          <li><a href="#device-permissions" class="toc-link">6. Device Permissions</a></li>
+          <li><a href="#third-parties" class="toc-link">7. Third-Party Services</a></li>
+          <li><a href="#data-retention" class="toc-link">8. Data Retention</a></li>
+          <li><a href="#data-deletion" class="toc-link">9. Account &amp; Data Deletion</a></li>
+          <li><a href="#children" class="toc-link">10. Children's Privacy</a></li>
+          <li><a href="#security" class="toc-link">11. Security &amp; Encryption</a></li>
+          <li><a href="#user-rights" class="toc-link">12. GDPR &amp; CCPA Rights</a></li>
+          <li><a href="#contact" class="toc-link">13. Contact Developer</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Content Sections -->
+    <div class="content-area">
+
+      <!-- Section 1: Overview -->
+      <section id="overview" class="policy-card">
+        <h2><span class="section-num">1</span> Overview &amp; Developer Identity</h2>
+        <p>
+          Welcome to <strong>Skudo</strong>, a modern, feature-rich Sudoku puzzle game application created by <strong>Prem Kalyan</strong> ("we", "us", or "our"). This Privacy Policy applies to the Android application Skudo, registered under the application package ID <code>com.prem.skudo</code> on Google Play.
+        </p>
+        <p>
+          We are committed to maintaining the highest standards of data integrity, transparency, and user privacy in compliance with:
+        </p>
+        <ul>
+          <li><strong>Google Play Developer Distribution Agreement and User Data Policies</strong> (including Data Safety requirements and Target SDK standards).</li>
+          <li><strong>General Data Protection Regulation (GDPR)</strong> for users in the European Economic Area (EEA) and the United Kingdom.</li>
+          <li><strong>California Consumer Privacy Act (CCPA) / California Privacy Rights Act (CPRA)</strong>.</li>
+        </ul>
+      </section>
+
+      <!-- Section 2: Summary -->
+      <section id="summary" class="policy-card">
+        <h2><span class="section-num">2</span> Quick Summary (TL;DR)</h2>
+        <div class="notice-box notice-info">
+          <span class="notice-icon">ℹ️</span>
+          <div>
+            <strong>Core Privacy Highlights:</strong>
+            <ul style="margin: 8px 0 0 16px;">
+              <li><strong>100% Offline &amp; Private:</strong> Skudo does not require any account, login, or internet connection to play. All puzzle progress and stats are stored strictly locally on your device.</li>
+              <li><strong>Zero Personal Data Collected:</strong> We do NOT collect, transmit, or share your name, email address, phone number, location, or device identifiers.</li>
+              <li><strong>No Firebase or Third-Party Tracking:</strong> The app does not include Firebase, analytics SDKs, advertising SDKs, or third-party trackers.</li>
+              <li><strong>Total Data Control:</strong> You can wipe all game data at any time by clearing the app data in your device settings or uninstalling the app.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Information We Collect -->
+      <section id="data-collected" class="policy-card">
+        <h2><span class="section-num">3</span> Information We Collect</h2>
+        <p>
+          <strong>Skudo does not collect or transmit any personal information to external servers.</strong> The app functions entirely locally on your device.
+        </p>
+
+        <h3>A. Local Gameplay Data (Stored on Your Device Only)</h3>
+        <p>
+          The following game state information is saved strictly within local device storage (Android SQLite Room Database and Jetpack DataStore) so you can resume your games:
+        </p>
+        <ul>
+          <li><strong>Puzzles &amp; Statistics:</strong> Puzzles completed, win streaks, best solve times, and difficulty records.</li>
+          <li><strong>Player Progression:</strong> In-game level, earned coins, and gems.</li>
+          <li><strong>Settings &amp; Customizations:</strong> Selected accent color, audio/haptics preferences, and hint counts.</li>
+          <li><strong>Saved Games:</strong> Board state, entered digits, pencil marks, and timer of active games.</li>
+        </ul>
+
+        <h3>B. Information We DO NOT Collect</h3>
+        <ul>
+          <li>No personal identification (name, email address, physical address, phone number).</li>
+          <li>No device advertising IDs (AAID), hardware serial numbers, or IMEI.</li>
+          <li>No precise or approximate geolocation data.</li>
+          <li>No user photos, contacts, camera access, or microphone recordings.</li>
+        </ul>
+      </section>
+
+      <!-- Section 4: Data Usage -->
+      <section id="data-usage" class="policy-card">
+        <h2><span class="section-num">4</span> How Information is Used</h2>
+        <p>Because no data leaves your device, local information is processed solely by your device's processor for gameplay:</p>
+        <ul>
+          <li><strong>Game Functionality:</strong> Generating Sudoku puzzles, checking solution validity, managing undo/redo stacks, and persisting saved games.</li>
+          <li><strong>Haptic Feedback:</strong> Providing subtle tactile vibrations when tapping cells or numbers (can be toggled in Settings).</li>
+        </ul>
+      </section>
+
+      <!-- Section 5: Play Console Data Safety -->
+      <section id="data-safety" class="policy-card">
+        <h2><span class="section-num">5</span> Google Play Data Safety Matrix</h2>
+        <p>
+          The table below reflects our exact disclosures for the <strong>Google Play Console Data Safety</strong> declaration:
+        </p>
+
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Data Types</th>
+                <th>Collection Status</th>
+                <th>Storage Location</th>
+                <th>Shared with 3rd Parties</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Personal Info</strong></td>
+                <td>Name, Email, Phone, User IDs</td>
+                <td><span class="badge badge-optional">Not Collected</span></td>
+                <td>None</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>App Activity</strong></td>
+                <td>Gameplay stats, solved puzzles, scores</td>
+                <td><span class="badge badge-optional">Stored Locally Only</span></td>
+                <td>On-device (SQLite / DataStore)</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Financial Info</strong></td>
+                <td>Payment details, credit card, bank info</td>
+                <td><span class="badge badge-optional">Not Collected</span></td>
+                <td>None</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Device / Other IDs</strong></td>
+                <td>Advertising ID, Android ID, Device IMEI</td>
+                <td><span class="badge badge-optional">Not Collected</span></td>
+                <td>None</td>
+                <td>No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 6: Device Permissions -->
+      <section id="device-permissions" class="policy-card">
+        <h2><span class="section-num">6</span> Device Permissions</h2>
+        <p>
+          Skudo adheres strictly to minimal permissions. The only permission requested is:
+        </p>
+
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Level</th>
+                <th>Purpose &amp; Usage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.VIBRATE</code></td>
+                <td>Normal</td>
+                <td>Provides tactile feedback when tapping numbers or entering moves. This can be enabled or disabled at any time in Settings.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notice-box notice-success">
+          <span class="notice-icon">🔒</span>
+          <div>
+            <strong>No Sensitive Permissions:</strong> Skudo does <em>NOT</em> request camera, microphone, contacts, location (GPS), SMS, or external storage permissions.
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Third-Party Services -->
+      <section id="third-parties" class="policy-card">
+        <h2><span class="section-num">7</span> Third-Party Service Providers</h2>
+        <p>
+          Skudo contains <strong>no third-party SDKs, no advertising networks, and no telemetry/analytics services</strong>. The app operates completely stand-alone.
+        </p>
+      </section>
+
+      <!-- Section 8: Data Retention -->
+      <section id="data-retention" class="policy-card">
+        <h2><span class="section-num">8</span> Data Retention &amp; Deletion</h2>
+        <p>
+          All data is stored locally on your device in your private app sandbox.
+        </p>
+        <ul>
+          <li><strong>Local Persistence:</strong> Data remains on your device for as long as you have the app installed.</li>
+          <li><strong>Data Deletion:</strong> You have full control over your data. To permanently delete all saved games, stats, and preferences, simply clear the app's storage in your Android device settings (<em>Settings &gt; Apps &gt; Skudo &gt; Storage &gt; Clear Storage / Clear Data</em>) or uninstall the application.</li>
+        </ul>
+      </section>
+
+      <!-- Section 9: Children's Privacy -->
+      <section id="children" class="policy-card">
+        <h2><span class="section-num">9</span> Children's Privacy (COPPA)</h2>
+        <p>
+          Skudo is a family-safe logic puzzle game. Because Skudo does not collect, transmit, or share any personal information from any user, it is fully compliant with the Children's Online Privacy Protection Act (COPPA) and GDPR-K.
+        </p>
+      </section>
+
+      <!-- Section 10: Security -->
+      <section id="security" class="policy-card">
+        <h2><span class="section-num">10</span> Security Standards</h2>
+        <p>
+          Because Skudo does not transmit personal data across the internet or operate external databases, your information is protected by Android's built-in application sandboxing security model.
+        </p>
+      </section>
+
+      <!-- Section 11: User Rights -->
+      <section id="user-rights" class="policy-card">
+        <h2><span class="section-num">11</span> Your Rights (GDPR &amp; CCPA/CPRA)</h2>
+        <p>Under applicable global privacy laws, you have full control over your data:</p>
+        <ul>
+          <li><strong>Right to Erasure / Deletion:</strong> You can delete all your data instantly at any time by clearing the app's storage or uninstalling the app.</li>
+          <li><strong>Right to Privacy:</strong> Since no personal data is collected or shared with third parties, your privacy is completely safeguarded by design.</li>
+        </ul>
+      </section>
+
+      <!-- Section 12: User Rights -->
+      <section id="user-rights" class="policy-card">
+        <h2><span class="section-num">12</span> Your Rights (GDPR &amp; CCPA/CPRA)</h2>
+        <p>Under applicable global privacy laws, you possess the following rights regarding your personal data:</p>
+        <ul>
+          <li><strong>Right to Access / Know:</strong> Request a copy of the personal data we hold about you.</li>
+          <li><strong>Right to Rectification:</strong> Request correction of inaccurate personal data.</li>
+          <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request that we delete your personal and gameplay data.</li>
+          <li><strong>Right to Data Portability:</strong> Obtain your data in a structured, machine-readable format.</li>
+          <li><strong>Right to Non-Discrimination:</strong> We will never discriminate against you (e.g., by denying gameplay) for exercising your privacy rights.</li>
+        </ul>
+        <p>To exercise any of these rights, please contact our support team at <a href="mailto:premkalyan2727@gmail.com" style="color: var(--accent-primary);">premkalyan2727@gmail.com</a>.</p>
+      </section>
+
+      <!-- Section 13: Contact Developer -->
+      <section id="contact" class="policy-card">
+        <h2><span class="section-num">13</span> Developer Contact Information</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data in Skudo, please contact:
+        </p>
+
+        <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 20px; margin: 16px 0;">
+          <p style="margin-bottom: 6px;"><strong>Developer Name:</strong> Prem Kalyan</p>
+          <p style="margin-bottom: 6px;"><strong>App:</strong> Skudo (com.prem.skudo)</p>
+          <p style="margin-bottom: 12px;"><strong>Contact Email:</strong> <code style="color: var(--accent-primary); font-size: 0.95rem;">premkalyan2727@gmail.com</code></p>
+          <button type="button" class="btn btn-secondary" id="copyEmailBtn" style="font-size: 0.8125rem;">
+            📋 Copy Contact Email
+          </button>
+        </div>
+
+        <p style="font-size: 0.88rem; color: var(--text-muted);">
+          We strive to acknowledge and resolve all privacy inquiries and data deletion requests within <strong>48 hours</strong>, and in all events within 30 days as required by law.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#data-safety">Data Safety</a>
+        <a href="#data-deletion">Account Deletion</a>
+        <a href="#children">Children's Privacy</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Prem Kalyan. All rights reserved. Skudo is a registered Android application.</p>
+      <p style="font-size: 0.78rem; color: var(--text-muted);">
+        Last updated: September 4, 2026. This policy meets or exceeds all current Google Play Developer Policy standards.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Theme Toggle Handler
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const root = document.documentElement;
+
+    function setTheme(theme) {
+      if (theme === 'light') {
+        root.setAttribute('data-theme', 'light');
+        themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      } else {
+        root.removeAttribute('data-theme');
+        themeIcon.innerHTML = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+      }
+      localStorage.setItem('skudo_privacy_theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('skudo_privacy_theme') || 
+      (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    setTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      setTheme(current === 'light' ? 'dark' : 'light');
+    });
+
+    // Copy Email Handler
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('premkalyan2727@gmail.com').then(() => {
+          const origText = copyEmailBtn.innerText;
+          copyEmailBtn.innerText = '✓ Copied to Clipboard!';
+          setTimeout(() => {
+            copyEmailBtn.innerText = origText;
+          }, 2500);
+        });
+      });
+    }
+
+    // Scroll spy for Table of Contents
+    const sections = document.querySelectorAll('.policy-card');
+    const navLinks = document.querySelectorAll('.toc-link');
+
+    window.addEventListener('scroll', () => {
+      let currentSectionId = '';
+      sections.forEach(section => {
+        const top = section.offsetTop - 140;
+        if (window.scrollY >= top) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSectionId}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
