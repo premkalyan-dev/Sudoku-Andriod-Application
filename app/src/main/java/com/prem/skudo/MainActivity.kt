@@ -720,7 +720,7 @@ fun SudokuHomeScreen(
             Text(
                 "SKUDO",
                 color = MaterialTheme.colorScheme.primary,
-                style = MaterialTheme.typography.displaySmall,
+                style = MaterialTheme.typography.displayMedium,
                 fontWeight = FontWeight.Black,
                 letterSpacing = 8.sp
             )
